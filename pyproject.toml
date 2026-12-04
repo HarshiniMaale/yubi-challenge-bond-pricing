@@ -1,0 +1,12 @@
+[project]
+name = "bondengine"
+version = "1.0.0"
+requires-python = "==3.13.*"
+dependencies = ["numpy==2.5.3"]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
